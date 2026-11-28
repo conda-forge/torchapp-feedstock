@@ -1,13 +1,13 @@
 {% set name = "torchapp" %}
-{% set version = "0.5.10" %}
+{% set version = "0.6.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/torchapp-{{ version }}.tar.gz
-  sha256: f6b4ec75f45fa7d431f4e1e25be291f499f8af92d196afea19a304e17f288a11
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/torchapp-{{ version }}.tar.gz
+  sha256: 3b226f547b073c2e19a7702572ff7d847cebd5700642363b5271f1358c9a8228
 
 build:
   entry_points:
